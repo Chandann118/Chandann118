@@ -26,7 +26,6 @@ Hi there! I'm **Chandan Yadav** (also known as **Yashu**), a **B.Tech (Informati
 ```bash
 chandann118@terminal:~$ neofetch --profile
   NAME      : Chandan Yadav (Yashu)
-  OS        : Linux / JVM Environment
   HOST      : Chandann118
   KERNEL    : Spring Boot Framework
   EDUCATION : B.Tech (Information Technology)
