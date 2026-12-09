@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Profile](https://img.shields.io/badge/👉%20VIEW%20PROFILE-github.com%2FChandann118-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chandann118)
+
 
 <br/><br/>
 
@@ -19,7 +19,7 @@
 
 ---
 
-### `// 01. SYSTEM_OVERVIEW`
+### `01. SYSTEM_OVERVIEW`
 
 Hi there! I'm **Chandan Yadav** (also known as **Yashu**), a **B.Tech (Information Technology)** student specializing in **Backend Engineering** with **Spring Boot** and passionate about algorithmic problem solving on **LeetCode**.
 
@@ -36,7 +36,7 @@ chandann118@terminal:~$ neofetch --profile
 
 ---
 
-### `// 02. TECHNICAL_FOCUS`
+### `02. TECHNICAL_FOCUS`
 
 ```
 ┌─────────────────────────────────┬─────────────────────────────────┐
@@ -57,7 +57,7 @@ chandann118@terminal:~$ neofetch --profile
 
 ---
 
-### `// 03. PROBLEM_SOLVING & ALGORITHMS`
+### `03. PROBLEM_SOLVING & ALGORITHMS`
 
 Solving core algorithmic challenges and mastering foundational data structures:
 
@@ -70,14 +70,14 @@ Solving core algorithmic challenges and mastering foundational data structures:
 
 ---
 
-### `// 04. ACADEMIC_BACKGROUND`
+### `04. ACADEMIC_BACKGROUND`
 
 - **Degree**: Bachelor of Technology (**B.Tech in Information Technology**)
 - **Focus**: Information Technology Systems, Object-Oriented Programming, Database Management, Data Structures & Algorithms, and Operating Systems.
 
 ---
 
-### `// 05. CONNECT & CONTACT`
+### `05. CONNECT & CONTACT`
 
 Feel free to connect, collaborate, or discuss backend engineering and technology:
 
