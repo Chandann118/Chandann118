@@ -18,7 +18,7 @@
 [![LeetCode](https://img.shields.io/badge/LEETCODE-CHANDANN118-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Chandann118)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CHANDANN118-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandann118)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-CHANDANN118-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](http://instagram.com/chandann118)
-[![Java](https://img.shields.io/badge/JAVAE4405F?style=for-the-badge&logo=instagram&logoColor=white)]
+[![Java](https://img.shields.io/badge/java--%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)]
 
 </div>
 
