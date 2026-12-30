@@ -31,7 +31,6 @@
 ![Python](https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=white)
  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-[![Portfolio](https://img.shields.io/badge/🇳🇵%20Portfolio-8B5CF6?style=for-the-badge)](https://chandankumaryadav.com.np)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chandnn188@gmail.com) 
 
 
